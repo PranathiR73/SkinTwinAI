@@ -1,0 +1,14 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.env
+uploads/*.jpg
+uploads/*.png
+uploads/*.jpeg
+!uploads/obs_*.jpg
+.DS_Store
+*.log
