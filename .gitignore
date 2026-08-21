@@ -12,3 +12,4 @@ uploads/*.jpeg
 !uploads/obs_*.jpg
 .DS_Store
 *.log
+backend/uploads/
